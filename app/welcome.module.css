@@ -1,0 +1,304 @@
+.page {
+  min-height: 100dvh;
+  overflow-x: hidden;
+  color: #13251f;
+  background:
+    radial-gradient(circle at 84% 8%, rgba(95, 187, 96, 0.12), transparent 30%),
+    linear-gradient(180deg, #f8fbf8 0%, #f4f8f5 100%);
+  font-family: Inter, "Segoe UI Variable Text", "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+.header {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 26px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoMark {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #f6fff5;
+  background: linear-gradient(145deg, #0b6b4b 0%, #179563 100%);
+  box-shadow: 0 8px 22px rgba(14, 108, 75, 0.18);
+}
+
+.brandText {
+  display: grid;
+  gap: 4px;
+  line-height: 1;
+}
+
+.brandText strong {
+  color: #11251e;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.brandText span {
+  color: #728078;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.loginButton {
+  min-height: 40px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d6dfd8;
+  border-radius: 9px;
+  color: #183129;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 8px rgba(28, 55, 43, 0.04);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.loginButton:hover {
+  transform: translateY(-1px);
+  border-color: #a7b9ad;
+  background: #ffffff;
+}
+
+.loginButton:focus-visible,
+.primaryButton:focus-visible {
+  outline: 3px solid rgba(58, 157, 98, 0.22);
+  outline-offset: 3px;
+}
+
+.content {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 74px 0 70px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 13px;
+  border: 1px solid rgba(28, 132, 84, 0.08);
+  border-radius: 999px;
+  color: #17633f;
+  background: #e4f5e7;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.hero h1 {
+  max-width: 840px;
+  margin: 20px 0 0;
+  color: #11251e;
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+}
+
+.hero h1 span {
+  color: #168254;
+  background: linear-gradient(95deg, #178354 0%, #66bd62 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero > p {
+  max-width: 660px;
+  margin: 22px 0 0;
+  color: #68766e;
+  font-size: 18px;
+  line-height: 1.65;
+  letter-spacing: -0.012em;
+}
+
+.primaryButton {
+  min-height: 48px;
+  margin-top: 30px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 10px;
+  color: #f7fff8;
+  background: linear-gradient(145deg, #0d754f 0%, #15945f 100%);
+  box-shadow: 0 12px 28px rgba(17, 111, 75, 0.2);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 800;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(17, 111, 75, 0.24);
+}
+
+.features {
+  padding: 0 0 82px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.featureCard {
+  min-height: 212px;
+  padding: 25px;
+  border: 1px solid #dfe7e1;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 28px rgba(37, 68, 51, 0.055);
+}
+
+.featureIcon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #146944;
+  background: #e7f5e8;
+}
+
+.featureCard h2 {
+  margin: 19px 0 0;
+  color: #173027;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.featureCard p {
+  margin: 9px 0 0;
+  color: #6d7a72;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+  .header,
+  .content {
+    width: min(100% - 40px, 820px);
+  }
+
+  .hero {
+    padding-top: 62px;
+  }
+
+  .hero h1 {
+    max-width: 760px;
+    font-size: clamp(46px, 8vw, 68px);
+  }
+
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .header,
+  .content {
+    width: calc(100% - 32px);
+  }
+
+  .header {
+    padding: 20px 0;
+  }
+
+  .logoMark {
+    width: 39px;
+    height: 39px;
+    flex-basis: 39px;
+  }
+
+  .brandText strong {
+    font-size: 21px;
+  }
+
+  .brandText span {
+    max-width: 165px;
+    font-size: 7px;
+    line-height: 1.25;
+  }
+
+  .loginButton {
+    min-height: 38px;
+    padding-inline: 16px;
+  }
+
+  .hero {
+    padding: 52px 0 52px;
+  }
+
+  .hero h1 {
+    margin-top: 17px;
+    font-size: clamp(40px, 12vw, 54px);
+    line-height: 1.01;
+  }
+
+  .hero > p {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.58;
+  }
+
+  .primaryButton {
+    width: 100%;
+    margin-top: 27px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding-bottom: 36px;
+  }
+
+  .featureCard {
+    min-height: 0;
+    padding: 22px;
+  }
+}
+
+@media (max-width: 390px) {
+  .header,
+  .content {
+    width: calc(100% - 26px);
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .loginButton {
+    padding-inline: 13px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+}
