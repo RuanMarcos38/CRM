@@ -9,6 +9,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: 'standalone',
     background_color: '#F4F7FC',
     theme_color: '#07152E',
-    orientation: 'any'
+    orientation: 'any',
+    icons: [{ src: '/crm-icon.svg', sizes: 'any', type: 'image/svg+xml' }]
   };
 }

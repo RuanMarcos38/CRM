@@ -296,7 +296,7 @@ export default function Dashboard() {
                       return (
                         <g key={bucket.label}>
                           <polygon points={x + ',' + y + ' ' + (x + 12) + ',' + (y - 9) + ' ' + (x + 67) + ',' + (y - 9) + ' ' + (x + 55) + ',' + y} fill="url(#crmBarTop)" />
-                          <polygon points={(x + 55) + ',' + y + ' ' + (x + 67) + ',' + (y - 9) + ' ' + (x + 67) + ',184 ' + (x + 55) + ',193" fill="url(#crmBarSide)" />
+                          <polygon points={(x + 55) + ',' + y + ' ' + (x + 67) + ',' + (y - 9) + ' ' + (x + 67) + ',184 ' + (x + 55) + ',193'} fill="url(#crmBarSide)" />
                           <rect x={x} y={y} width="55" height={height} rx="5" fill="url(#crmBarFront)" />
                           <text x={x + 28} y="215" textAnchor="middle" fill="#526178" fontSize="10">{bucket.label}</text>
                         </g>
